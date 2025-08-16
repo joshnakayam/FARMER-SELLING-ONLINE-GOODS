@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="icon"  type="image/x-icon" href="./Farmer’s Market.png">
+    <style>
+        body {
+            margin: 0;
+            overflow: hidden;
+            font-family: Arial, sans-serif;
+            display: flex;
+            height: 200vh;
+            background-image: url("./farmingbackgorund.jpg");
+            background-repeat: no-repeat;
+            background-size:cover;
+           
+        }
+
+        .class1 {
+            display: flex;
+            width: 100%;
+        }
+
+        .class2 {
+            background-color: #333;
+            color: white;
+            width: 250px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .profile img {
+            border-radius: 50%;
+            margin-bottom: 10px;
+        }
+
+        .profile h2 {
+            margin: 10px 20px;
+        }
+
+        .class2 nav ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .class2 nav ul li {
+            margin: 15px 0;
+            margin-bottom: 30px;
+        }
+
+        .class2 nav ul li a {
+            color: rgba(255, 255, 255, 0.989);
+            text-decoration: none;
+            font-size: 25px;
+            
+        }
+
+        .main-content {
+            flex: 1;
+            padding: 10px;
+            
+        }
+
+        header {
+            background-color: #2a2a2a;
+            padding: 10px;
+            text-align: right;
+        }
+
+        header nav a {
+            color: white;
+            margin-left: 20px;
+            text-decoration: none;
+            font-size: 25px;
+        }
+
+        .about {
+            background-color: white;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 5px;
+        }
+
+        .about h2 {
+            margin-top: 0;
+        }
+
+        .about form {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 15px;
+        }
+
+        .about label {
+            font-weight: bold;
+        }
+
+        .about input {
+            padding: 10px;
+            font-size: 14px;
+            width: 35%;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        button{
+            width:100px;
+            background-color:#39e75f;
+            padding:10px 20px;
+            text-align:center;
+            display: block;
+            margin: auto;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="class1">
+        <div class="class2">
+            <div class="profile">
+                <img src="profile picture.jpg" alt="Profile Picture">
+                <h2 align="center">New User</h2>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="./PROJECT.html">Home</a></li>
+                    <li><a href="#">Work</a></li>
+                    <li><a href="#">Settings</a></li>
+                    
+                </ul>
+            </nav>
+        </div>
+        <div class="main-content">
+            <header>
+                <nav>
+                    <a href="#">Support</a>
+                    <a href="./Project login page.html">Logout</a>
+                </nav>
+            </header>
+            <section class="about">
+                <h2>About</h2>
+                <form>
+                    <label for="full-name">Full Name:</label>
+                    <input type="text" id="full-name" placeholder="Enter full name">
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" placeholder="Enter email">
+
+                    <label for="phone">Phone:</label>
+                    <input type="text" id="phone" placeholder="Enter phone number">
+
+                    <label for="address">Address:</label>
+                    <input type="text" id="address" placeholder="Enter address">
+
+
+		    <div style="display: flex; align-items: center; justify-content: center; gap: 10px;">
+            <button type="button" style="background-color: transparent; border: none; cursor: pointer;">
+
+            </button>
+                    <button type="clear">Clear</button>
+                    <button type="save">Save</button>
+                    
+                </form>
+            </section>
+        </div>
+    </div>
+</body>
+</html>

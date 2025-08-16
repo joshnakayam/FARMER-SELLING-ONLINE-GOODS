@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New User</title>
+    <link rel="icon"  type="image/x-icon" href="./Farmer’s Market.png">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-image: url("./farmer3.webp");
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        .registration-box {
+            background-color: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+            padding: 30px;
+            width: 350px;
+            text-align: center;
+            position: relative;
+            left: 300px;
+            
+        }
+
+        .registration-box h2 {
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        .input-field {
+            margin-bottom: 15px;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .input-field label {
+            font-size: 14px;
+            margin-bottom: 5px;
+            color: #666;
+        }
+
+        .input-field input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+            font-size: 14px;
+        }
+
+        .submit-button {
+            width: 100%;
+            padding: 10px;
+            background-color: #14a122; /* Greenish submit button */
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            color: white;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        .submit-button:hover {
+            background-color: #22b0a3; /* Darker green on hover */
+        }
+
+        .form-footer-text {
+            margin-top: 15px;
+            font-size: 14px;
+            color: #888;
+        }
+
+        .form-footer-text a {
+            color: #28c7b7;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .form-footer-text a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="registration-box">
+        <h2 align="left">New User!</h2>
+        <form>
+            <div class="input-field">
+                <b><label for="firstname">First Name</label></b>
+                <input type="text" id="firstname" name="firstname" placeholder="First Name" required>
+            </div>
+            <div class="input-field">
+                 <b><label for="lastname">Last Name</label></b>
+                <input type="text" id="lastname" name="lastname" placeholder="Last Name" required>
+            </div>
+            <div class="input-field">
+                <b><label for="email">Email</label></b>
+                <input type="email" id="email" name="email" placeholder="Email" required>
+            </div>
+            <div class="input-field">
+                <b><label for="mobilenumber">Mobile Number</label></b>
+                <input type="tel" id="mobilenumber" name="mobilenumber" placeholder="Mobile Number" required>
+            </div>
+            <div class="input-field">
+                <b><label for="password">Password</label></b>
+                <input type="password" id="password" name="password" placeholder="Password" required>
+            </div>
+            <button type="submit" class="submit-button"><a href="./PROJECT.html" style="text-decoration: none; color: white">Submit</a></button>
+        </form>
+    </div>
+</body>
+</html>

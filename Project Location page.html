@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Location Anytime & Anywhere</title>
+    <link rel="icon"  type="image/x-icon" href="./Farmer’s Market.png">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url("realmap.png");
+            background-size: cover;
+            background-repeat: no-repeat;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .location {
+            width: 70%;
+            max-width: 1000px;
+            padding: 20px;
+            background-color: rgba(255, 255, 255, 0.36);
+            border-radius: 15px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 32px;
+            color: #333;
+        }
+
+        .search-city {
+            position: relative;
+            margin-bottom: 30px;
+        }
+
+        .search-bar {
+            width: 100%;
+            height: 45px;
+            padding: 10px;
+            border: 2px solid #333;
+            border-radius: 25px;
+            font-size: 16px;
+            padding-right: 40px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        }
+
+        .search-symbol {
+            position: absolute;
+            top: 50%;
+            right: 15px;
+            transform: translateY(-50%);
+            font-size: 24px;
+            color: #333;
+            cursor: pointer;
+        }
+
+        .suggestions {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background-color: white;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            max-height: 200px;
+            overflow-y: auto;
+            display: none;
+        }
+
+        .suggestions li {
+            padding: 10px;
+            cursor: pointer;
+        }
+
+        .suggestions li:hover {
+            background-color: #f1f1f1;
+        }
+
+        .city-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 40px;
+        }
+
+        .city-name{
+            position: relative;
+            overflow: hidden;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .city-name img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 15px 15px 0 0;
+        }
+
+        .city-name h3 {
+            margin: 0;
+            padding: 15px;
+            background-color: #333333c3;
+            color: white;
+            text-align: center;
+            border-radius: 0 0 15px 15px;
+            font-size: 18px;
+        }
+
+        .city-name:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.263);
+        }
+
+        .sub-areas {
+            display: none;
+            margin-top: 10px;
+            background-color: rgba(255, 255, 255, 0.9);
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            max-height: 0;
+            transition: max-height 0.5s ease-in-out;
+        }
+
+        .sub-areas ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .sub-areas li {
+            padding: 8px 0;
+            font-size: 16px;
+            color: #333;
+            cursor: pointer;
+        }
+
+        .sub-areas li:hover {
+            background-color: #f1f1f1;
+            padding-left: 10px;
+            transition: 0.3s ease;
+        }
+
+        .sub-areas li:not(:last-child) {
+            border-bottom: 1px solid #ddd;
+        }
+
+        .sub-areas.expanded {
+            display: block;
+            max-height: 500px;
+            transition: max-height 0.5s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+    <div class="location">
+        <div class="search-city">
+            <input type="search" placeholder="Search for a location" class="search-bar" id="search-bar" oninput="filterSuggestions()" autocomplete="off">
+            <span class="search-symbol">&#x1F50D;</span>
+            <ul class="suggestions" id="suggestions-list"></ul>
+        </div>
+        <h1>Cities Near Me</h1><br>
+        <div class="city-list">
+            <div class="city-name" onclick="toggleSubAreas('vijayawada-areas')">
+                <img src="vijayawada1 image.jpg" alt="Vijayawada">
+                <h3>Vijayawada</h3>
+            </div>
+            <div id="vijayawada-areas" class="sub-areas">
+                <ul>
+                    <li onclick="selectSubArea('Gannavaram')">Gannavaram</li>
+                    <li onclick="selectSubArea('Nunna')">Nunna</li>
+                    <li onclick="selectSubArea('Poranki')">Poranki</li>
+                    <li onclick="selectSubArea('Ramavarappadu')">Ramavarappadu</li>
+                </ul>
+            </div>
+
+            <div class="city-name" onclick="toggleSubAreas('hyderabad-areas')">
+                <img src="hyderabad image.jpeg" alt="Hyderabad">
+                <h3>Hyderabad</h3>
+            </div>
+            <div id="hyderabad-areas" class="sub-areas">
+                <ul>
+                    <li onclick="selectSubArea('Begumpet')">Begumpet</li>
+                    <li onclick="selectSubArea('Gachibowli')">Gachibowli</li>
+                    <li onclick="selectSubArea('Kukatpally')">Kukatpally</li>
+                    <li onclick="selectSubArea('Secunderabad')">Secunderabad</li>
+                </ul>
+            </div>
+
+            <div class="city-name" onclick="toggleSubAreas('bengaluru-areas')">
+                <img src="bengaluru1 image.jpeg" alt="bengaluru">
+                <h3>bengaluru</h3>
+            </div>
+            <div id="bengaluru-areas" class="sub-areas">
+                <ul>
+                    <li onclick="selectSubArea('Jayanagar')">Jayanagar</li>
+                    <li onclick="selectSubArea('Malleswaram')">Malleswaram</li>
+                    <li onclick="selectSubArea('Malleswaram')">Koramangala</li>
+                    <li onclick="selectSubArea('Indiranagar')">Indiranagar</li>
+                </ul>
+            </div>
+        
+            <div class="city-name" onclick="toggleSubAreas('Guntur-areas')">
+                <img src="GUNTUR image.jpg" alt="Guntur">
+                <h3>Guntur</h3>
+            </div>
+            <div id="Guntur-areas" class="sub-areas">
+                <ul>
+                    <li onclick="selectSubArea('Brook Bond Colony')">Brook Bond Colony</li>
+                    <li onclick="selectSubArea('Arundelpet')">Arundelpet</li>
+                    <li onclick="selectSubArea('Suryarao pet')">Suryarao pet</li>
+                    <li onclick="selectSubArea('Nallapadu')">Nallapadu</li>
+                </ul>
+            </div>
+            <div class="city-name" onclick="toggleSubAreas('Tirupati-areas')">
+                <img src="tirupati image.jpeg" alt="Tirupati">
+                <h3>Tirupati</h3>
+            </div>
+            <div id="Tirupati-areas" class="sub-areas">
+                <ul>
+                    <li onclick="selectSubArea('Tirumala')">Tirumala</li>
+                    <li onclick="selectSubArea('Sri Kalahasti')">Sri Kalahasti</li>
+                    <li onclick="selectSubArea('Renigunta')">Renigunta</li>
+                    <li onclick="selectSubArea('Chandragiri')">Chandragiri</li>
+                </ul>
+            </div>
+            <div class="city-name" onclick="toggleSubAreas('Kochi-areas')">
+                <img src="kochi image.jpeg" alt="Kochi">
+                <h3>Kochi</h3>
+            </div>
+            <div id="Kochi-areas" class="sub-areas">
+                <ul>
+                    <li onclick="selectSubArea('Edapally')">Edapally</li>
+                    <li onclick="selectSubArea('Palarivattom')">Palarivattom</li>
+                    <li onclick="selectSubArea('Vyttila')">Vyttila</li>
+                    <li onclick="selectSubArea('Kadavanthra')">Kadavanthra<li>
+                </ul>
+            </div>
+            <div class="city-name" onclick="toggleSubAreas('Mysuru-areas')">
+                <img src="mysuru image.jpeg" alt="Mysuru">
+                <h3>Mysuru</h3>
+            </div>
+            <div id="Mysuru-areas" class="sub-areas">
+                <ul>
+                    <li onclick="selectSubArea('Vijayanagar')">Vijayanagar</li>
+                    <li onclick="selectSubArea('Kuvempunagar')">Kuvempunagar</li>
+                    <li onclick="selectSubArea('Rajiv Nagar')">Rajiv Nagar</li>
+                    <li onclick="selectSubArea('Siddhartha Nagar')">Siddhartha Nagar</li>
+                </ul>
+            </div>
+            <div class="city-name" onclick="toggleSubAreas('Madurai-areas')">
+                <img src="Madhurai image.jpeg" alt="Madurai">
+                <h3>Madurai</h3>
+            </div>
+            <div id="Madurai-areas" class="sub-areas">
+                <ul>
+                    <li onclick="selectSubArea('Simmakkal')">Simmakkal</li>
+                    <li onclick="selectSubArea('Koodal Nagar')">Koodal Nagar</li>
+                    <li onclick="selectSubArea('Tallakulam')">Tallakulam</li>
+                    <li onclick="selectSubArea('Goripalayam')">Goripalayam</li>
+                </ul>
+            </div>
+            <div class="city-name" onclick="toggleSubAreas('Ranchi-areas')">
+                <img src="Ranchi image.jpg" alt="Ranchi">
+                <h3>Ranchi</h3>
+            </div>
+            <div id="Ranchi-areas" class="sub-areas">
+                <ul>
+                    <li onclick="selectSubArea('Hinoo')">Hinoo</li>
+                    <li onclick="selectSubArea('Bariatu')">Bariatu</li>
+                    <li onclick="selectSubArea('Kanke')">Kanke</li>
+                    <li onclick="selectSubArea('Doranda')">Doranda</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function toggleSubAreas(cityId) {
+            const subAreas = document.getElementById(cityId);
+            if (subAreas.classList.contains('expanded')) {
+                subAreas.classList.remove('expanded');
+            } else {
+                const allSubAreas = document.querySelectorAll('.sub-areas');
+                allSubAreas.forEach(area => area.classList.remove('expanded'));
+                subAreas.classList.add('expanded');
+            }
+        }
+
+
+        function selectSubArea(areaName) {
+            document.getElementById('search-bar').value = areaName;
+            document.getElementById('suggestions-list').style.display = 'none'; 
+        }
+
+        function filterSuggestions() {
+            const input = document.getElementById('search-bar').value.toLowerCase();
+            const suggestions = locations.filter(location => location.toLowerCase().includes(input));
+            const suggestionsList = document.getElementById('suggestions-list');
+            suggestionsList.innerHTML = '';
+
+            if (suggestions.length === 0 || input === '') {
+                suggestionsList.style.display = 'none';
+            } else {
+                suggestions.forEach(suggestion => {
+                    const li = document.createElement('li');
+                    li.textContent = suggestion;
+                    li.onclick = () => {
+                        document.getElementById('search-bar').value = suggestion;
+                        suggestionsList.style.display = 'none';
+                    };
+                    suggestionsList.appendChild(li);
+                });
+                suggestionsList.style.display = 'block';
+            }
+        }
+    </script>
+</body>
+</html>

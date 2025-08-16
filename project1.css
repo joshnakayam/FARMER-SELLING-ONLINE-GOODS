@@ -1,0 +1,2924 @@
+body{
+    background-image: url("./land\ 2.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+body::-webkit-scrollbar {
+    display: none;
+}
+
+
+.A{
+    height: 80px;
+    width: 100%;
+    border: 1px solid black;
+    background-color: lightgreen;
+    border: px solid black;
+
+}
+.Logo{
+    position: relative;
+    top: 6px;
+    left: 10px;
+}
+.LogoName{
+    height: 25px;
+    width: 250px;
+    border: 1px solid black;
+    position: relative;
+    top: -55px;
+    left: 90px;
+    border: 0px solid black;
+}
+.AA{
+    height: 20px;
+    width: 50px;
+    position: relative;
+    right: -670px;
+    top: -38px;
+    border: 0px solid black;
+    border-radius: 5px 5px 5px 5px;
+}
+.material-symbols-outlined{
+    position: relative;
+    right: -850px;
+    top: -59px;
+}
+.material-symbols-outlined a:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.B{
+    height: 40px;
+    width: 450px;
+    font-size: medium;
+    border-bottom: 1px solid black;
+    position: relative;
+    top: -50px;
+    left: 570px;
+}
+.C{
+    height:20px;
+    width: 45px;
+    border: 1px solid black;
+    position: relative;
+    right: 7px;
+    border: 0px solid black;
+    top: -4px;
+}
+.C:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.D{
+    height: 20px;
+    width: 46px;
+    border: 1px solid black;
+    position: relative;
+    right: -71px;
+    top: -24px;
+    border: 0px solid black;
+
+}
+.D:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.E{
+    height: 20px;
+    width: 42px;
+    border: 1px solid black;
+    position: relative;
+    right: -150px;
+    top: -44px;
+    border: 0px solid black;
+}
+.E:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.F{
+    height: 20px;
+    width: 62px;
+    border: 1px solid black;
+    position: relative;
+    right: -222px;
+    top: -64px;
+    border: 0px solid black;
+}
+.F:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.G{
+    height: 20px;
+    width: 30px;
+    border: 1px solid black;
+    position: relative;
+    right: -308px;
+    top: -84px;
+    border: 0px solid black;  
+}
+.G:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.H{
+    height: 20px;
+    width: 78px;
+    border: 1px solid black;
+    position: relative;
+    right: -370px;
+    top: -104px;
+    border: 0px solid black;
+}
+.H:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.A1{
+    height: 500px;
+    width: 100%;
+    border: 0px solid black;
+
+}
+.A2{
+    height:100%;
+    width: 154px;
+    border: 1px solid black;
+    list-style: none;
+    background-color: lightgreen;
+    position: sticky;
+    
+}
+.A2 a:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.A2 ul {
+    list-style: none;
+    padding: 0;
+}
+
+.A2 ul li {
+    margin: 10px 20px;
+}
+
+.A3{
+    height: 500px;
+    width: 977px;
+    border: 1px solid black;
+    position: relative;
+    left: 155px;
+    top: -502px;
+    height: 100%;
+    background-image: url("./gold-and-white-abstract-watercolor-background-free-vector.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow-y:scroll;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+.A3::-webkit-scrollbar {
+    display: none;
+}
+.A3 .slideshow-container {
+    max-width: 100%;
+    position: relative;
+    margin: auto;
+}
+.A3 .mySlides {
+    display: none;
+}
+.A3 .fade {
+    animation-name: fade;
+    animation-duration: 1.5s;
+}
+@keyframes fade {
+    from {opacity: .4} 
+    to {opacity: 1}
+}
+
+.Fixy{
+    height: 100px;
+    width: 100%;
+    border: 1px solid black;
+    position: relative;
+    top: -105px;
+    background-color: green;
+    border: 0px solid black;
+}
+.Fixy1{
+    height: 50px;
+    width: 500px;
+    border: 1px solid black;
+    color: white;
+    position: relative;
+    left: 25%;
+    top: 40px;
+    border: 0px solid black;
+}
+.A4{
+    height:400px;
+    width: 400px;
+    border: 1px solid black;
+    position: relative;
+    left: 5%;
+    top: 60px;
+    border: 0px solid black;
+
+}
+#A5{
+    height: 400px;
+    width: 450px;
+    border: 1px solid black;
+    position: relative;
+    left: 52%;
+    top: -360px;
+    background-color: #fffcf4;
+    border-radius: 4px 4px 4px 4px;
+    border: 0px solid black;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+
+}
+.A6{
+    height:100px;
+    width: 100%;
+    border-bottom: 1px solid black;
+    border-spacing: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 0px solid black;
+
+   
+}
+.A6 ul{
+    list-style: none;
+    padding: 0;
+}
+.A6 ul li {
+    margin: 10px 20px;
+}
+.A7{
+    height: 200px;
+    width: 500px;
+    border: 1px solid black;
+    position: relative;
+    top: -340px;
+    left: 24%;
+    color: orange;
+    border: 0px solid black;
+
+}
+.A8{
+    height: 30px;
+    width: 500px;
+    border: 1px solid black;
+    position: relative;
+    top: -495px;
+    left: 25%;
+    border: 0px solid black;
+}
+#B1{
+    height:70px;
+    width: 140px;
+    border: 1px solid black;
+    position: relative;
+    top: -480px;
+    left: 10px;
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    border-radius: 5px 5px 5px 5px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+.BB{
+    height: 200px;
+    width: 820px;
+    border: 0px solid black;
+    position:relative;
+    top: -450px;
+    left: 140px;
+    overflow-x: scroll;
+    overflow-y: hidden;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+#BB::-webkit-scrollbar {
+    display: none;
+  }
+.B2{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: 5px;
+    left: 10px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+    
+}
+.B21{
+    position: relative;
+    top: 25px;
+    left: 32px;
+
+}
+.B2:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.B22{
+    height: -500px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -60px;
+    left: 45px;
+    border: 0px solid black;
+}
+.B3{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -204px;
+    left: 240px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+}
+.B31{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.B32{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -270px;
+    left: 273px;
+    border: 0px solid black;
+}
+.B3:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.B4{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -425px;
+    left: 470px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+}
+.B41{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.B42{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -492px;
+    left: 503px;
+    border: 0px solid black;
+}
+.B4:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.B5{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -646px;
+    left: 700px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+}
+.B51{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.B52{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -712px;
+    left: 733px;
+    border: 0px solid black;
+}
+.B5:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.B6{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -867px;
+    left: 930px;
+    border-radius: 8px 8px 8px 8px;
+    background-color:whitesmoke;
+    border: 0px solid black;
+}
+.B61{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.B62{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -932px;
+    left: 965px;
+    border: 0px solid black;
+}
+.B6:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.B7{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -1088px;
+    left: 1160px;
+    border-radius: 8px 8px 8px 8px;
+    background-color:whitesmoke;
+    border: 0px solid black;
+}
+.B71{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.B72{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -1154px;
+    left: 1195px;
+    border: 0px solid black;
+}
+.B7:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+#C1{
+    height:70px;
+    width: 140px;
+    border: 1px solid black;
+    position: relative;
+    top: -400px;
+    left: 9px;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    border-radius: 5px 5px 5px 5px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    background-color: whitesmoke;
+    border: 0px solid black;
+}
+.CC{
+    height: 200px;
+    width: 820px;
+    border: 1px solid black;
+    position: relative;
+    top: -370px;
+    left: 140px;
+    border: 0px solid black;
+    overflow-x: scroll;
+    overflow-y: hidden;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+#CC::-webkit-scrollbar {
+    display: none;
+}
+.C2{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: 5px;
+    left: 10px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.C21{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.C22{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -61px;
+    left: 43px;
+    border: 0px solid black;
+}
+.C2:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.C3{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -216px;
+    left: 239px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.C31{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.C32{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -282px;
+    left: 271px;
+    border: 0px solid black;
+}
+.C3:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.C4{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -437px;
+    left: 470px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.C41{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.C42{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -502px;
+    left: 502px;
+    border: 0px solid black;
+}
+.C4:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.C5{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -658px;
+    left: 700px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.C51{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.C52{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -725px;
+    left: 733px;
+    border: 0px solid black;
+}
+.C5:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.C6{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -879px;
+    left: 932px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.C61{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.C62{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -945px;
+    left: 965px;
+    border: 0px solid black;
+}
+.C6:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.C7{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -1100px;
+    left: 1162px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.C71{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.C72{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -1165px;
+    left: 1195px;
+    border: 0px solid black;
+}
+.C7:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+#D1{
+    height:70px;
+    width: 140px;
+    border: 1px solid black;
+    position: relative;
+    top: -315px;
+    left: 10px;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    border-radius: 5px 5px 5px 5px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    background-color: whitesmoke;
+    border: 0px solid black;
+}
+.DD{
+    height: 200px;
+    width: 820px;
+    border: 1px solid black;
+    position:relative;
+    top: -284px;
+    left: 140px;
+    border: 0px solid black;
+    overflow-x: scroll;
+    overflow-y: hidden;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+#DD::-webkit-scrollbar {
+    display: none;
+}
+.D2{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: 5px;
+    left: 10px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.D21{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.D22{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -61px;
+    left: 42px;
+    border: 0px solid black;
+}
+.D2:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.D3{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -216px;
+    left: 240px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.D31{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.D32{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -282px;
+    left: 273px;
+    border: 0px solid black;
+}
+.D3:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.D4{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -437px;
+    left: 470px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.D41{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.D42{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -503px;
+    left: 502px;
+    border: 0px solid black;
+}
+.D4:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.D5{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -658px;
+    left: 700px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.D51{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.D52{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -724px;
+    left: 732px;
+    border: 0px solid black;
+}
+.D5:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.D6{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -879px;
+    left: 930px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.D61{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.D62{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -945px;
+    left: 963px;
+    border: 0px solid black;
+}
+.D6:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.D7{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -1100px;
+    left: 1160px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.D71{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.D72{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -1166px;
+    left: 1193px;
+    border: 0px solid black;
+}
+.D7:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+#E1{
+    height:70px;
+    width: 140px;
+    border: 1px solid black;
+    position: relative;
+    top: -232px;
+    left: 10px;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    border-radius: 5px 5px 5px 5px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    background-color: whitesmoke; 
+    border: 0px solid black;
+}
+.EE{
+    height: 200px;
+    width: 820px;
+    border: 1px solid black;
+    position:relative;
+    top: -200px;
+    left: 140px;
+    border: 0px solid black;
+    overflow-x: scroll;
+    overflow-y: hidden;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+#EE::-webkit-scrollbar {
+    display: none;
+}
+.E2{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: 5px;
+    left: 10px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.E21{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.E22{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -61px;
+    left: 43px;
+    border: 0px solid black;
+}
+.E2:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.E3{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -216px;
+    left: 240px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.E31{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.E32{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -282px;
+    left: 273px;
+    border: 0px solid black;
+}
+.E3:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.E4{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -437px;
+    left: 470px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.E41{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.E42{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -503px;
+    left: 503px;
+    border: 0px solid black;
+}
+.E4:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.E5{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -658px;
+    left: 700px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.E51{
+    position: relative;
+    top: 25px;
+    left: 32px;
+
+}
+.E52{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -725px;
+    left: 733px;
+    border: 0px solid black;
+}
+.E5:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.E6{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -879px;
+    left: 930px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.E61{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.E62{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -945px;
+    left: 963px;
+    border: 0px solid black;
+}
+.E6:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.E7{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -1100px;
+    left: 1160px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.E71{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.E72{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -1166px;
+    left: 1193px;
+    border: 0px solid black;
+}
+.E7:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+#F1{
+    height:70px;
+    width: 140px;
+    border: 1px solid black;
+    position: relative;
+    top: -150px;
+    left: 10px;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    border-radius: 5px 5px 5px 5px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    background-color: whitesmoke; 
+    border: 0px solid black;
+}
+.FF{
+    height: 200px;
+    width: 820px;
+    border: 1px solid black;
+    position:relative;
+    top: -115px;
+    left: 140px;
+    border: 0px solid black;
+    overflow-x: scroll;
+    overflow-y: hidden;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+#FF::-webkit-scrollbar {
+    display: none;
+}
+.F2{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: 5px;
+    left: 10px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.F21{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.F22{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -61px;
+    left: 45px;
+    border: 0px solid black;
+}
+.F2:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.F3{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -216px;
+    left: 240px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.F31{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.F32{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -282px;
+    left: 272px;
+    border: 0px solid black;
+}
+.F3:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.F4{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -437px;
+    left: 470px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.F41{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.F42{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -503px;
+    left: 503px;
+    border: 0px solid black;
+}
+.F4:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.F5{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -658px;
+    left: 700px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.F51{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.F52{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -725px;
+    left: 733px;
+    border: 0px solid black;
+}
+.F5:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.F6{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -879px;
+    left: 930px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.F61{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.F62{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -945px;
+    left: 963px;
+    border: 0px solid black;
+}
+.F6:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.F7{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -1100px;
+    left: 1160px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.F71{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.F72{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -1166px;
+    left: 1193px;
+    border: 0px solid black;
+}
+.F7:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+#G1{
+    height:70px;
+    width: 140px;
+    border: 1px solid black;
+    position: relative;
+    top: -63px;
+    left: 10px;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    border-radius: 5px 5px 5px 5px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    background-color: whitesmoke; 
+    border: 0px solid black;
+}
+.GG{
+    height: 200px;
+    width: 820px;
+    border: 1px solid black;
+    position:relative;
+    top: -30px;
+    left: 140px;
+    border: 0px solid black;
+    overflow-x: scroll;
+    overflow-y: hidden;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+#GG::-webkit-scrollbar {
+    display: none;
+}
+.G2{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: 5px;
+    left: 10px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.G21{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.G22{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -61px;
+    left: 45px;
+    border: 0px solid black;
+}
+.G2:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.G3{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -216px;
+    left: 240px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.G31{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.G32{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -282px;
+    left: 272px;
+    border: 0px solid black;
+}
+.G3:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.G4{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -437px;
+    left: 470px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.G41{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.G42{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -503px;
+    left: 503px;
+    border: 0px solid black;
+}
+.G4:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.G5{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -658px;
+    left: 700px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.G51{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.G52{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -725px;
+    left: 733px;
+    border: 0px solid black;
+}
+.G5:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.G6{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -879px;
+    left: 930px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.G61{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.G62{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -945px;
+    left: 963px;
+    border: 0px solid black;
+}
+.G6:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.G7{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -1100px;
+    left: 1160px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.G71{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.G72{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -1166px;
+    left: 1193px;
+    border: 0px solid black;
+}
+.G7:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+#H1{
+    height:70px;
+    width: 140px;
+    border: 1px solid black;
+    position: relative;
+    top: 20px;
+    left: 10px;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    border-radius: 5px 5px 5px 5px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    background-color: whitesmoke; 
+    border: 0px solid black;
+}
+.HH{
+    height: 200px;
+    width: 820px;
+    border: 1px solid black;
+    position:relative;
+    top: 55px;
+    left: 140px;
+    border: 0px solid black;
+    overflow-x: scroll;
+    overflow-y: hidden;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+#HH::-webkit-scrollbar {
+    display: none;
+}
+.H2{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: 5px;
+    left: 10px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.H21{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.H22{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -61px;
+    left: 45px;
+    border: 0px solid black;
+}
+.H2:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.H3{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -216px;
+    left: 240px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.H31{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.H32{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -282px;
+    left: 272px;
+    border: 0px solid black;
+}
+.H3:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.H4{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -437px;
+    left: 470px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.H41{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.H42{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -503px;
+    left: 503px;
+    border: 0px solid black;
+}
+.H4:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.H5{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -658px;
+    left: 700px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.H51{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.H52{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -725px;
+    left: 733px;
+    border: 0px solid black;
+}
+.H5:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.H6{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -879px;
+    left: 930px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.H61{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.H62{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -945px;
+    left: 963px;
+    border: 0px solid black;
+}
+.H6:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.H7{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -1100px;
+    left: 1160px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.H71{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.H72{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -1166px;
+    left: 1193px;
+    border: 0px solid black;
+}
+.H7:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+#I1{
+    height:70px;
+    width: 140px;
+    border: 1px solid black;
+    position: relative;
+    top: 104px;
+    left: 10px;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    border-radius: 5px 5px 5px 5px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    background-color: whitesmoke; 
+    border: 0px solid black;
+}
+.II{
+    height: 200px;
+    width: 820px;
+    border: 1px solid black;
+    position:relative;
+    top: 140px;
+    left: 140px;
+    border: 0px solid black;
+    overflow-x: scroll;
+    overflow-y: hidden;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+#II::-webkit-scrollbar {
+    display: none;
+}
+.I2{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: 5px;
+    left: 10px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.I21{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.I22{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -61px;
+    left: 45px;
+    border: 0px solid black;
+}
+.I2:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.I3{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -216px;
+    left: 240px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.I31{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.I32{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -282px;
+    left: 272px;
+    border: 0px solid black;
+}
+.I3:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.I4{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -437px;
+    left: 470px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.I41{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.I42{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -503px;
+    left: 503px;
+    border: 0px solid black;
+}
+.I4:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.I5{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -658px;
+    left: 700px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.I51{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.I52{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -725px;
+    left: 733px;
+    border: 0px solid black;
+}
+.I5:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.I6{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -879px;
+    left: 930px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.I61{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.I62{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -945px;
+    left: 963px;
+    border: 0px solid black;
+}
+.I6:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+.I7{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -1100px;
+    left: 1160px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.I71{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.I72{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -1166px;
+    left: 1193px;
+    border: 0px solid black;
+}
+.I7:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+#J1{
+    height:70px;
+    width: 140px;
+    border: 1px solid black;
+    position: relative;
+    top: 188px;
+    left: 10px;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    border-radius: 5px 5px 5px 5px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    background-color: whitesmoke; 
+    border: 0px solid black;
+}
+.JJ{
+    height: 200px;
+    width: 820px;
+    border: 1px solid black;
+    position:relative;
+    top: 220px;
+    left: 140px;
+    border: 0px solid black;
+    overflow-x: scroll;
+    overflow-y: hidden;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+#JJ::-webkit-scrollbar {
+    display: none;
+}
+.J2{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: 5px;
+    left: 10px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.J21{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.J22{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -61px;
+    left: 45px;
+    border: 0px solid black;
+}
+.J2:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.J3{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -216px;
+    left: 240px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.J31{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.J32{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -282px;
+    left: 272px;
+    border: 0px solid black;
+}
+.J3:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.J4{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -437px;
+    left: 470px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.J41{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.J42{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -503px;
+    left: 503px;
+    border: 0px solid black;
+}
+.J4:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.J5{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -658px;
+    left: 700px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.J51{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.J52{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -725px;
+    left: 733px;
+    border: 0px solid black;
+}
+.J5:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.J6{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -879px;
+    left: 930px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.J61{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.J62{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -945px;
+    left: 963px;
+    border: 0px solid black;
+}
+.J6:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.J7{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -1100px;
+    left: 1160px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.J71{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.J72{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -1166px;
+    left: 1193px;
+    border: 0px solid black;
+}
+.J7:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+#K1{
+    height:70px;
+    width: 140px;
+    border: 1px solid black;
+    position: relative;
+    top: 268px;
+    left: 10px;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    border-radius: 5px 5px 5px 5px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    background-color: whitesmoke; 
+    border: 0px solid black;
+}
+.KK{
+    height: 200px;
+    width: 820px;
+    border: 1px solid black;
+    position:relative;
+    top: 300px;
+    left: 140px;
+    border: 0px solid black;
+    overflow-x: scroll;
+    overflow-y: hidden;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+#KK::-webkit-scrollbar {
+    display: none;
+}
+.K2{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: 5px;
+    left: 10px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.K21{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.K22{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -61px;
+    left: 45px;
+    border: 0px solid black;
+}
+.K2:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.K3{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -216px;
+    left: 240px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.K31{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.K32{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -282px;
+    left: 272px;
+    border: 0px solid black;
+}
+.K3:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.K4{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -437px;
+    left: 470px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.K41{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.K42{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -503px;
+    left: 503px;
+    border: 0px solid black;
+}
+.K4:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.K5{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -658px;
+    left: 700px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.K51{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.K52{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -725px;
+    left: 733px;
+    border: 0px solid black;
+}
+.K5:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.K6{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -879px;
+    left: 930px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.K61{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.K62{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -945px;
+    left: 963px;
+    border: 0px solid black;
+}
+.K6:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.K7{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -1100px;
+    left: 1160px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.K71{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.K72{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -1166px;
+    left: 1193px;
+    border: 0px solid black;
+}
+.K7:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+#L1{
+    height:70px;
+    width: 140px;
+    border: 1px solid black;
+    position: relative;
+    top: 350px;
+    left: 10px;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    border-radius: 5px 5px 5px 5px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    background-color: whitesmoke; 
+    border: 0px solid black;
+}
+.LL{
+    height: 200px;
+    width: 820px;
+    border: 1px solid black;
+    position:relative;
+    top: 380px;
+    left: 140px;
+    border: 0px solid black;
+    overflow-x: scroll;
+    overflow-y: hidden;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+#LL::-webkit-scrollbar {
+    display: none;
+}
+.L2{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: 5px;
+    left: 10px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.L21{
+    position: relative;
+    top: 22px;
+    left: 32px;
+}
+.L22{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -54px;
+    left: 45px;
+    border: 0px solid black;
+}
+.L2:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.L3{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -216px;
+    left: 240px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.L31{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.L32{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -282px;
+    left: 272px;
+    border: 0px solid black;
+}
+.L3:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.L4{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -437px;
+    left: 470px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.L41{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.L42{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -503px;
+    left: 503px;
+    border: 0px solid black;
+}
+.L4:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.L5{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -658px;
+    left: 700px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.L51{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.L52{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -725px;
+    left: 733px;
+    border: 0px solid black;
+}
+.L5:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.L6{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -879px;
+    left: 930px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.L61{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.L62{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -945px;
+    left: 963px;
+    border: 0px solid black;
+}
+.L6:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.L7{
+    height:170px;
+    width: 160px;
+    border: 1px solid black;
+    position: relative;
+    top: -1100px;
+    left: 1160px;
+    border-radius: 8px 8px 8px 8px;
+    background-color: whitesmoke;
+    border: 0px solid black;
+
+}
+.L71{
+    position: relative;
+    top: 25px;
+    left: 32px;
+}
+.L72{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    position: relative;
+    top: -1166px;
+    left: 1193px;
+    border: 0px solid black;
+}
+.L7:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.A10{
+    height: 200px;
+    width: 500px;
+    border: 1px solid black;
+    position: relative;
+    top: 390px;
+    left: 300px;
+    color: #61ce70;
+    border: 0px solid black;
+
+}
+.A11{
+    height: 30px;
+    width: 500px;
+    border: 1px solid black;
+    position: relative;
+    top: 250px;
+    left: 255px;
+    border: 0px solid black;
+}
+.A12{
+    height:350px;
+    width: 530px;
+    border: 1px solid black;
+    position: relative;
+    left: 10px;
+    top: 270px;
+    border: 0px solid black;
+
+}
+.A13{
+    height: 350px;
+    width: 425px;
+    border: 1px solid black;
+    position: relative;
+    left: 535px;
+    top: -80px;
+    background-color:white;
+    border: 0px solid black;
+
+}
+.A130{
+    height:100px;
+    width: 100%;
+    border-bottom: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 0px solid black;
+}
+.A130 ul{
+    list-style: none;
+    padding: 0;
+}
+.A130 ul li {
+    margin: 5px 20px;
+}
+.A130 img:hover{
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+#A14{
+    height: 260px;
+    width: 800px;
+    border: 1px solid black;
+    position: relative;
+    top: -10px;
+    left: 145px;
+    background-color:#fffcf4;
+    border-radius: 4px 4px 4px 4px;
+    border: 0px solid black;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+
+}
+#A14:hover{
+    background-color: #fffcf4;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.A15{
+    height: 480px;
+    width: 977px;
+    border: 1px solid black;
+    position: relative;
+    top: 100px;
+    background-color: black;
+    border: 0px solid black;
+}
+.A16{
+    height: 150px;
+    width: 150px;
+    border: 1px solid black;
+    position: relative;
+    top: 80px;
+    left: 80px;
+    border: 0px solid black;
+}
+.A17{
+    height: 200px;
+    width: 180px;
+    border: 1px solid black;
+    position: relative;
+    left: 300px;
+    top: -71px;
+    border: 0px solid black;
+}
+.A17 ul{
+    list-style: none;
+    padding: 0;
+}
+.A17 ul li {
+    margin: 10px 20px;
+}
+.A18{
+    height: 200px;
+    width: 200px;
+    border: 1px solid black;
+    position: relative;
+    left: 500px;
+    top: -287px;
+    border: 0px solid black;
+}
+.A18 ul{
+    list-style: none;
+    padding: 0;
+}
+.A18 ul li {
+    margin: 10px 20px;
+}
+#A19{
+    height: 200px;
+    width: 250px;
+    border: 1px solid black;
+    position: relative;
+    left: 710px;
+    top: -503px;
+    border: 0px solid black;
+}
+#A19 ul{
+    list-style: none;
+    padding: 0;
+}
+#A19 ul li {
+    margin: 10px 20px;
+}
+.A20{
+    height: 60px;
+    width: 976px;
+    border: 1px solid black;
+    position: relative;
+    top: -440px;
+    background-color: #2a2a2a;
+    border: 1px solid black;
+}
+.A21{
+    height: 30px;
+    width: 140px;
+    border: 1px solid black;
+    position: relative;
+    left: 800px;
+    top: 20px;
+    color: white;
+    letter-spacing: 3px;
+    border: 0px solid black;
+}
+.A210{
+    height: 20px;
+    width: 400px;
+    border: 1px solid black;
+    position: relative;
+    left: -750px;
+    top: 3px;
+    color: white;
+    border: 0px solid black;
+}
+.A22{
+    height: 19px;
+    width: 18px;
+    border: 1px solid black;
+    position: relative;
+    left: 5px;
+    top: -15px;
+    border: 0px solid black;
+}
+.A22:hover{
+    background-color: lightsalmon;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.A23{
+    height: 19px;
+    width: 18px;
+    border: 1px solid black;
+    position: relative;
+    left: 28px;
+    top: -33px;
+    border: 0px solid black;
+}
+.A23:hover{
+    background-color: lightsalmon;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.A24{
+    height: 19px;
+    width: 18px;
+    border: 1px solid black;
+    position: relative;
+    left: 51px;
+    top: -52px;
+    border: 0px solid black;
+}
+.A24:hover{
+    background-color: lightsalmon;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.A25{
+    height: 19px;
+    width: 18px;
+    border: 1px solid black;
+    position: relative;
+    left: 74px;
+    top: -71px;
+    border: 0px solid black;
+}
+.A25:hover{
+    background-color: lightsalmon;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.A26{
+    height: 19px;
+    width: 18px;
+    border: 1px solid black;
+    position: relative;
+    left: 97px;
+    top: -92px;
+    border: 0px solid black;
+}
+.A26:hover{
+    background-color: lightsalmon;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+

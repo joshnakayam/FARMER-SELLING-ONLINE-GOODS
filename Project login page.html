@@ -1,0 +1,179 @@
+<html>
+<head>
+    <title>
+        My page
+    </title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="icon"  type="image/x-icon" href="./Farmer’s Market.png">
+    <style>
+        body{
+            background-color: #000000;
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+        }
+        body::-webkit-scrollbar {
+            display: none;
+        }
+        br{
+            margin-bottom: 10px;
+        }
+
+        form {
+            width: 300px;
+            margin: 60px auto;
+            background-color: rgba(0, 0, 0, 0.223);
+            padding: 1px;
+            margin-right: 100px;
+            margin-top: 25px;
+            border: 1px solid white;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        input[type="text"], input[type="password"] {
+            width: 200px;
+            padding: 10px;
+            margin-left: 50px;
+            margin-bottom: 15px;
+            border: 2px solid white;
+            border-radius: 40px;
+        }
+
+        body{
+            background-image: url("black bgd image.avif");
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+        .leftImage {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5); 
+            z-index: -1;
+        }
+        .vegetable{
+            position: absolute;
+            left: 30px;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 0;
+            max-height: 90%; 
+            max-width: 60%;
+            width: 1000px; 
+            object-fit: cover;
+            height: auto; 
+        }
+        button1 {
+            color: white;
+            padding: 10px 20px;
+            text-align: center;
+            size: 50px;
+            width: 90px;
+            font-size: 45px;
+            position: relative;
+            display: block;
+            margin: auto;
+        }
+
+        button2 {
+            background-color: #04AA6D;
+            color: white;
+            padding: 10px 20px;
+            cursor: pointer;
+            width: 60px;
+            display:block;
+            margin: auto;
+   
+        }
+        button2:hover {
+            opacity: 0.8;
+        }
+    
+        .psw {
+            color: white;
+            margin-bottom: 20px;
+            padding-left: 175px;
+        }
+
+        .psw a {
+            text-decoration: none;
+            color: white;
+
+        }
+
+        .psw a:hover {
+            color: #04AA6D;
+        }
+
+        .footer {
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        .footer a {
+            text-decoration: none;
+            color: white;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .footer a:hover {
+            color:#04AA6D; 
+        }
+
+        .fa-linkedin {
+            font-size: 24px;
+            margin-right: 10px;
+            color: blue; 
+        }
+
+        .fa-google {
+            font-size: 24px;
+            margin-right: 10px;
+            color: red;
+        }
+
+        .footer-box {
+            background-color: rgba(0, 0, 0, 0.223);
+            padding: 5px;
+            margin-top: 5px;
+            width: 150px;
+            border: 1px solid #ccc;
+            display: inline-block;
+            margin: 0 auto;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="mainpage">
+        <div class="LeftImage"></div> 
+         <img src="vegetables2 image.jpg" alt="vegetable Image" class="vegetable">
+        <form>
+            <div class="Login">
+                <button1 type="submit">Login</button1><br><br>
+
+                <input type="text" placeholder="Username" name="uname" required><br><br>
+
+                <input type="password" placeholder="Password" name="psw" required><br><br>
+
+                <span class="psw"><a href="./Project1 forget password.html">Forgot password?</a></span><br><br>
+                <span class="psw"><a href="Project Newuser page.html">New User?</a></span><br><br>
+
+                <button2 type="submit"><a href="PROJECT.html" style="text-decoration: none; color: black;">Submit</button2><br>
+
+                <div class="footer">
+                    <div class="footer-box">
+                        <a href="https://in.linkedin.com" target="_blank"><i class="fa fa-linkedin"></i>LinkedIn</a>
+                    </div>
+                    <div class="footer-box">
+                        <a href="https://www.google.co.in/" target="_blank" style="text-decoration: none;"><i class="fa fa-google"></i>Google</a>
+                    </div>
+                </div>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

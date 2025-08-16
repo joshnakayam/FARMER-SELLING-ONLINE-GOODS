@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="./Farmer’s Market.png">
+    <style>
+        * {
+            margin: -8px;         
+            padding: 0; 
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background: url('https://via.placeholder.com/1920x1080') no-repeat center center/cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-image: url("./F3.jpg");
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+        .contact-box {
+            background-color: #87CEEB;
+            padding: 40px;
+            border-radius: 10px;
+            max-width: 1000px;
+            width: 100%;
+            box-shadow: 0 8px 16px rgba(238, 50, 144, 0.2);
+        }
+
+        h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        p {
+            text-align: center;
+            font-size: 16px;
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+
+        .form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        input,
+        textarea {
+            padding: 12px;
+            margin-bottom: 20px;
+            border-radius: 20px;
+            border: none;
+            font-size: 14px;
+        }
+
+        input[type="text"],
+        input[type="email"] {
+            width: 100%;
+        }
+
+        textarea {
+            height: 100px;
+            resize: none;
+        }
+
+        button {
+            padding: 20px;
+            background-color: #000000;
+            border: none;
+            border-radius: 5px;
+            color: white;
+            font-size: 25px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .info {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+        }
+
+        .info div {
+            text-align: center;
+        }
+
+        .info i {
+            font-size: 24px;
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+   
+    <div class="contact-box">
+        <h2>Contact Us</h2>
+        <div class="info">
+            <div class="address">
+                <i class="fa fa-home"></i>
+                <p>4-6 Urban colony,<br>Tirupati, AndhraPradesh, 517501</p>
+            </div>
+            <div class="phone">
+                <i class="fa fa-phone"></i>
+                <p>9509030001</p>
+            </div>
+            <div class="email">
+                <i class="fa fa-envelope"></i>
+                <p>farmersmarket@gmail.com</p>
+            </div>
+        </div>
+        <p>If you have any questions or inquiries, feel free to reach out to us using the form below.</p>
+        <form class="form">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" placeholder="Your Message" required></textarea>
+            <button type="submit"><a href="./project1 incontactus send message.html" style="text-decoration: none; color: white;">Send Message</a></button>
+        </form>
+    </div>
+</body>
+</html>

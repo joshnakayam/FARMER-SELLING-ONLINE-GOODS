@@ -1,0 +1,190 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Product Purchase</title> 
+    <link rel="icon"  type="image/x-icon" href="./Farmer’s Market.png">
+    <style> 
+        body { 
+            font-family: 'Arial', sans-serif; 
+            margin: 0; 
+            padding: 50px; 
+            background: url('cultivation.jpg') no-repeat center center fixed; 
+            background-size: cover; 
+            color: #333; 
+        } 
+        h1, h2, p { 
+            color: #fff; 
+        } 
+        .container { 
+            width: 100%; 
+            max-width: 1200px; 
+            margin: 50px auto; 
+            text-align: center; 
+        } 
+        .product-selection { 
+            display: flex; 
+            justify-content: center; 
+            gap: 50px; 
+        } 
+        .product { 
+            border: 1px solid #000; 
+            border-radius: 15px; 
+            padding: 20px; 
+            background-color: rgba(255, 255, 255, 0.8); 
+            cursor: pointer; 
+            transition: transform 0.3s, box-shadow 0.3s; 
+        } 
+        .product:hover { 
+            transform: scale(1.05); 
+            box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.5); 
+        } 
+        .product img { 
+            width: 150px; 
+            height: auto; 
+            margin-bottom: 15px; 
+            border-radius: 10px; 
+        } 
+        .form-section { 
+            display: none; 
+            background-color: rgba(0, 0, 0, 0.6); 
+            padding: 30px; 
+            border-radius: 20px; 
+            margin-top: 20px; 
+        } 
+        .form-section.active { 
+            display: block; 
+        } 
+        .payment-option { 
+            border: 1px solid #fff; 
+            border-radius: 10px; 
+            padding: 10px; 
+            margin: 10px; 
+            display: inline-block; 
+            cursor: pointer; 
+            transition: background-color 0.3s; 
+        } 
+        .payment-option:hover { 
+            background-color: rgba(255, 255, 255, 0.3); 
+        } 
+        .success-message { 
+            color: green; 
+            font-size: 1.5rem; 
+            font-weight: bold; 
+            display: none; 
+        } 
+        #address, #phone-number { 
+            width: 80%; 
+            padding: 10px; 
+            border-radius: 5px; 
+            border: none; 
+            margin-top: 10px; 
+            margin-bottom: 20px; 
+        } 
+        button { 
+            padding: 10px 20px; 
+            border: none; 
+            border-radius: 10px; 
+            background-color: #000; 
+            color: white; 
+            cursor: pointer; 
+            transition: background-color 0.3s; 
+        } 
+        button:hover { 
+            background-color: #333; 
+        } 
+    </style> 
+</head> 
+<body> 
+    <div class="Buy"> 
+        <div class="product-selection" id="product-selection"> 
+            <div class="product" onclick="showProductDetails('pomegranate', 180)"> 
+                <img src="./pomegranate.jpg" alt="pomegranate"> 
+                <p style="color: black;">pomegranate - ₹180 per unit</p> 
+                <a href="project1 addtocart.html" id="add-to-cart" style="text-decoration: none;">Add to Cart</a> 
+            </div>
+        </div> 
+
+        <div id="product-details" class="form-section"> 
+            <h2 id="product-name"></h2> 
+            <p>Price per unit: ₹<span id="unit-price"></span></p> 
+            <label for="quantity" style="color: white;">Select Quantity:</label> 
+            <input type="number" id="quantity" value="1" min="1" onchange="updateTotalPrice()"> 
+            <p>Total Price: ₹<span id="total-price"></span></p> 
+            <button onclick="proceedToAddress()">Buy Now</button> 
+        </div> 
+
+        <div id="address-section" class="form-section"> 
+            <h2 style="color: white;">Enter Your Address</h2> 
+            <textarea id="address" placeholder="Enter your address"></textarea> 
+            <button onclick="proceedToPayment()">Next: Payment</button> 
+        </div> 
+
+        <div id="payment-section" class="form-section"> 
+            <h2>Choose Payment Method</h2> 
+            <div class="payment-option" onclick="selectPayment('Phone Pay')" style="color: white;">Phone Pay</div> 
+            <div class="payment-option" onclick="selectPayment('Google Pay')" style="color: white;">Google Pay</div> 
+            <div class="payment-option" onclick="selectPayment('Paytm')" style="color: white;">Paytm</div> 
+            <div class="payment-option" onclick="selectPayment('Cash on Delivery')" style="color: white;">Cash on Delivery</div> 
+
+            <div id="phone-input" style="display: none;"> 
+                <h3 style="color: white;">Enter Your Phone Number for Payment</h3> 
+                <input type="text" id="phone-number" placeholder="Enter phone number"> 
+                <button onclick="completePayment()">Complete Payment</button> 
+            </div> 
+        </div> 
+        <div class="success-message" id="success-message" style="color: lightgreen;">Payment is successful!</div> 
+    </div> 
+
+    <script> 
+        let selectedProduct = ''; 
+        let unitPrice = 0; 
+
+        function showProductDetails(productName, price) { 
+            selectedProduct = productName; 
+            unitPrice = price; 
+            document.getElementById('product-name').textContent = productName; 
+            document.getElementById('unit-price').textContent = price; 
+            document.getElementById('total-price').textContent = price; 
+            document.getElementById('product-selection').style.display = 'none'; 
+            document.getElementById('product-details').classList.add('active'); 
+        } 
+
+        function updateTotalPrice() { 
+            const quantity = document.getElementById('quantity').value; 
+            const totalPrice = quantity * unitPrice; 
+            document.getElementById('total-price').textContent = totalPrice; 
+        } 
+
+        function proceedToAddress() { 
+            document.getElementById('product-details').classList.remove('active'); 
+            document.getElementById('address-section').classList.add('active'); 
+        } 
+
+        function proceedToPayment() { 
+            document.getElementById('address-section').classList.remove('active'); 
+            document.getElementById('payment-section').classList.add('active'); 
+        } 
+
+        function selectPayment(method) { 
+            if (method !== 'Cash on Delivery') { 
+                document.getElementById('phone-input').style.display = 'block'; 
+            } else { 
+                document.getElementById('phone-input').style.display = 'none'; 
+                completePayment(); 
+            } 
+        } 
+
+        function completePayment() { 
+            const phoneNumber = document.getElementById('phone-number').value; 
+            if (phoneNumber || document.getElementById('phone-input').style.display === 'none') { 
+                document.getElementById('payment-section').classList.remove('active'); 
+                document.getElementById('success-message').style.display = 'block'; 
+            } else { 
+                alert('Please enter your phone number for online payment!'); 
+            } 
+        } 
+    </script> 
+</body> 
+</html>
